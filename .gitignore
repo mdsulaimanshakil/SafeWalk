@@ -1,0 +1,46 @@
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xccheckout
+xcuserdata/
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager
+.build/
+Packages/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+Secrets.xcconfig
+Secrets-*.xcconfig
+secrets/
+*.secret
+
+# Private keys and certificates
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile
+
+# Firebase private credentials
+service-account*.json
+firebase-adminsdk*.json
+
+# Firebase configuration
+GoogleService-Info.plist
+
+# Logs
+*.log
